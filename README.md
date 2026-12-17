@@ -15,12 +15,11 @@
 
 ### 👨‍💻 Sobre mim
 
-- 🏢 Desenvolvedor na **TOTVS**, no time do **Datasul Financeiro** (Contas a Pagar e Contas a Receber)
-- 🔄 Migro telas Progress para a web com **Angular + PO UI** e construo **APIs REST em Progress 4GL**
-- 📱 Antes disso, fui estagiário na **MFDS Tech Sistemas** (agronegócio), trabalhando com front-end e **React Native**
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na Unicesumar
-- 🌱 Estudando **Node.js** e aprofundando em **JavaScript / TypeScript**
-- 🎮 Nas horas vagas: CS2, League of Legends e mangá
+- 🏢 Desenvolvedor na **TOTVS**, trabalhando no ERP **Datasul** (módulo financeiro)
+- 💻 Back-end em **Progress 4GL** e front-end em **Angular + PO UI**
+- 📱 Experiência anterior com **React Native** no agronegócio
+- 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
+- 🌱 Estudando **Node.js** e **TypeScript**
 
 ### 🛠️ Tecnologias
 
