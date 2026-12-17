@@ -1,40 +1,60 @@
-<!--
-**Gabriel-Galego/Gabriel-Galego** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Olá, eu sou o Gabriel Galego 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Analista de Desenvolvimento de Software</b> · Progress 4GL · Angular · PO UI<br>
+  Maringá, PR 🇧🇷 · Remoto
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Gabriel Galego
-<a href="https://www.instagram.com/gabriel_galegos/" rel="nofollow"><img align="left" width="80px" src="https://cdn-icons-png.flaticon.com/128/747/747562.png" alt="instagram" data-canonical-src="https://i.ibb.co/qkGSp1D/instagram.png" style="max-width: 100%;"></a> 
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabriel-galego-690710193"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://twitter.com/bielgalegoS"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.instagram.com/gabriel_galegos/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
 
-<a href="https://twitter.com/bielgalegoS" rel="nofollow"><img align="left" width="80px" src="https://cdn-icons-png.flaticon.com/128/1384/1384075.png" alt="twitter" data-canonical-src="https://i.ibb.co/ZcFHDpv/twitter.png" style="max-width: 100%;"></a>
+---
 
-<a href="https://www.linkedin.com/in/gabriel-galego-690710193" rel="nofollow"><img width="80px"   src="https://cdn-icons-png.flaticon.com/128/1384/1384072.png" alt="linkedin" data-canonical-src="https://i.ibb.co/RyZx12b/linkedin.png" style="max-width: 100%;"></a>  
+### 👨‍💻 Sobre mim
 
-# Hello, Devs!! 👋
-Tenho 25 anos, moro em Maringá/PR e sou apaixonado por tecnologia 🖥, programação 👨🏼‍💻 e games 🎮! Sou iniciante no universo da programação, e quanto mais aprendo tecnologias novas, mais tenho um ataque cardiáco quando as coisas não funcionam, mas é isso que faz valer mais a pena quando você consegue solucionar o bug!
+- 🏢 Desenvolvedor na **TOTVS**, no time do **Datasul Financeiro** (Contas a Pagar e Contas a Receber)
+- 🔄 Migro telas Progress para a web com **Angular + PO UI** e construo **APIs REST em Progress 4GL**
+- 📱 Antes disso, fui estagiário na **MFDS Tech Sistemas** (agronegócio), trabalhando com front-end e **React Native**
+- 🎓 Cursando **Análise e Desenvolvimento de Sistemas** na Unicesumar
+- 🌱 Estudando **Node.js** e aprofundando em **JavaScript / TypeScript**
+- 🎮 Nas horas vagas: CS2, League of Legends e mangá
 
-<p align="center" dir="auto">
-<img data-target="animated-image.replacedImage" class="AnimatedImagePlayer-animatedImage" src="https://c.tenor.com/41I-iMyClCgAAAAd/programmer-programming.gif" style="width: 350px;"></p>
+### 🛠️ Tecnologias
 
-### 🖥️ Tecnologias e Ferramentas:
+**Trabalho no dia a dia**
 
-<code align="left"><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" style="max-width: 100%;" /></code>
-<code align="left"><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" style="max-width: 100%;" /></code>
-<code align="left"><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="max-width: 100%;" /></code>
-<code align="left"><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" style="max-width: 100%;" /></code>
-<code align="left"><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="max-width: 100%;" /></code>
-<code align="left"><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="max-width: 100%;" /></code><br><br>
+![Progress 4GL](https://img.shields.io/badge/Progress_4GL-5CE500?style=for-the-badge&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![PO UI](https://img.shields.io/badge/PO_UI-0C9ABE?style=for-the-badge&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logoColor=white)
 
-  
- <p dir="auto"><a href="https://www.instagram.com/gabriel_galegos" rel="nofollow"><img align="left" alt="Instagram" width="22px" src="https://github.com/Aakarsh-B/trying-repos/raw/master/insta.svg" style="max-width: 100%;">
-</a><a href="https://twitter.com/bielgalegoS" rel="nofollow"><img align="left" alt="Twitter" width="22px" src="https://github.com/Aakarsh-B/trying-repos/raw/master/twitter.svg" style="max-width: 100%;">
-</a><a href="https://www.linkedin.com/in/gabriel-galego-690710193" rel="nofollow"><img align="left" alt="LinkedIn" width="22px" src="https://github.com/Aakarsh-B/trying-repos/raw/master/linkedin.svg" style="max-width: 100%;"></p>
+**Também uso**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**Ferramentas**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+### 🐍 Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabriel-Galego/Gabriel-Galego/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gabriel-Galego/Gabriel-Galego/output/github-contribution-grid-snake.svg">
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Gabriel-Galego/Gabriel-Galego/output/github-contribution-grid-snake.svg">
+</picture>
